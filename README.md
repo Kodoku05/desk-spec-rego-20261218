@@ -62,8 +62,9 @@ Checked with `makefun desk next --campaign spec-rego` on
 - Allowed leaf paths: `src/**/*.js`, `test/**/*.js`,
   `docs/leaves/*.md`.
 
-So this entry joins the round now, and leaf work waits for the
-house to post wave 3 or 4 cases; a leaf is then built on the latest
+So this entry joins the round now (0 points until a leaf is
+credited), and leaf work waits for the house to post wave 3 or 4
+cases; a leaf is then built on the latest
 campaign head, touching only that leaf's own files, tested locally
 against OPA v1.23.0 and the repository's public examples, and sent
 one leaf per submission:
